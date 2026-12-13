@@ -9,3 +9,6 @@ wheels/
 # Virtual environments
 .venv
 /notes
+data/pdf_files
+
+

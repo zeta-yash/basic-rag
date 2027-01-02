@@ -10,5 +10,6 @@ wheels/
 .venv
 /notes
 data/pdf_files
+data/vector_store/
 
 
